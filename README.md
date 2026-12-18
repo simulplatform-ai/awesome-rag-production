@@ -1108,6 +1108,11 @@ This approach scales better than human evaluation and provides consistent, autom
     Note that `prometheus-eval` has itself been quiet since mid-2025; the
     released model weights remain usable, but treat the harness as a research
     artifact rather than a maintained dependency.
+- [Supposing](https://github.com/simulplatform-ai/supposing)
+  - Ranks retrieved chunks, answers, or prompt variants with a pairwise LLM judge
+    and reports a confidence range for every rank, so a reranker or prompt change
+    is adopted only when the judge can tell the candidates apart. Ships as a
+    Python library, CLI, and GitHub Action, with checks for judge position bias.
 
 **Key Metrics:**
 
